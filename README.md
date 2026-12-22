@@ -2,7 +2,7 @@
 
 Estudante de **Tecnologia da Informação na UFRN (IMD)**, focado em **desenvolvimento back-end com Java e Spring Boot**. Gosto de transformar problemas do dia a dia em software
 
-- 🔭 Atualmente: construindo o **PelManager**, uma aplicação full-stack para organizar peladas de futebol
+- 🔭 Atualmente: construindo o **Convoca**, um framework em Java/Spring Boot para apps de grupos que se reúnem periodicamente
 - 🌱 Estudando: Spring Boot, APIs REST, estruturas de dados e programação concorrente
 - 🎓 Também já explorei: IoT com ESP32, C/C++, Rust e IA aplicada à educação
 

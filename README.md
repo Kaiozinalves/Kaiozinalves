@@ -24,6 +24,8 @@ Estudante de **Tecnologia da Informação na UFRN (IMD)**, focado em **desenvolv
 
 | Projeto | Descrição | Stack |
 |---|---|---|
+| [**Jarvis**](https://github.com/Kaiozinalves/jarvis) | Agente pessoal para macOS com memória em notas, skills, calendário e pedidos de permissão na tela, desenvolvido com assistência de IA | Python · JavaScript · Claude Code |
+| [**Convoca**](https://github.com/Kaiozinalves/Convoca) | Framework para apps de grupos que se reúnem periodicamente: presença, equipes, avaliação e divisão de custos. Nasceu do PelManager | Java · Spring Boot · React · PostgreSQL |
 | [**PelManager**](https://github.com/Kaiozinalves/pelmanager) | Organização de peladas: grupos, check-in, sorteio balanceado de times e avaliações | Java · Spring Boot · React · PostgreSQL |
 | [**Algebra Tutor ITS**](https://github.com/Kaiozinalves/algebra-tutor-its) | Sistema Tutor Inteligente de álgebra com Mastery Learning e chat socrático via Gemini | React · FastAPI · SQLite · Gemini API |
 | [**Árvores Balanceadas**](https://github.com/Kaiozinalves/arvores-balanceadas-avl-rubro-negra) | Implementação e comparação de árvores AVL e Rubro-Negra para alto volume de dados | Java |
